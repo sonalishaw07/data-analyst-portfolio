@@ -1,0 +1,92 @@
+/* Home page: remove the width limit and padding */
+.content:has(.hero-wrap) {
+  max-width: none;
+  padding: 0;
+}
+
+.hero-wrap { position: relative; }
+
+.hero {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background: #c4252b;
+}
+.hero-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Text on the left side */
+.hero-text {
+  position: absolute;
+  left: 5%;
+  bottom: 9%;
+  width: min(380px, 36%);
+  color: #fff;
+}
+
+.hello {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  text-shadow: 0 0 14px rgba(255, 255, 255, 0.6);
+}
+
+.hero-name {
+  font-family: 'Dancing Script', cursive;
+  font-size: clamp(64px, 9vw, 130px);
+  line-height: 1;
+  margin: 0 0 14px;
+  text-shadow:
+    0 0 10px rgba(255, 255, 255, 0.7),
+    0 0 36px rgba(255, 255, 255, 0.45),
+    0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.hero-bio {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.6;
+  margin: 0 0 24px;
+  color: #fff;
+  text-shadow: 0 0 12px rgba(255, 255, 255, 0.45);
+}
+
+.hero-buttons { display: flex; flex-wrap: nowrap; gap: 12px; }
+
+.pill {
+  padding: 15px 26px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.pill:hover { transform: translateY(-3px); }
+
+.pill.solid {
+  background: #fff;
+  color: #d4222a;
+  box-shadow: 0 0 24px rgba(255, 255, 255, 0.65);
+}
+.pill.glass {
+  color: #fff;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 22px rgba(255, 255, 255, 0.4);
+}
+
+/* On phones, the text goes below the picture */
+@media (max-width: 800px) {
+  .hero { height: 60vh; }
+  .hero-text { position: static; width: 100%; padding: 18px; }
+}
