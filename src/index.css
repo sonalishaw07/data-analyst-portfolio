@@ -98,3 +98,6 @@ h1 { font-size: 34px; margin: 0 0 6px; }
   .grid.two, .grid.three { grid-template-columns: 1fr; }
   .big { font-size: 34px; }
 }
+
+/* Home page uses the full width */
+.content.full { max-width: none; padding: 0; }
